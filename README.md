@@ -1,7 +1,7 @@
 # TrackMyOJT
 
 ## Overview
-TrackMyOJT is an Android application designed to help students track their On-the-Job Training (OJT) hours and activities. It provides a convenient way to log daily shifts, monitor progress towards required hours, and generate reports.
+TrackMyOJT is an application designed to help students track their On-the-Job Training (OJT) hours and activities. It provides a convenient way to log daily shifts, monitor progress towards required hours, and generate reports.
 
 ## Features
 - **Dashboard**: View real-time progress, total hours logged, and remaining hours.
@@ -13,21 +13,7 @@ TrackMyOJT is an Android application designed to help students track their On-th
     - Biometric/PIN Lock security
     - Dark Mode support
     - Backup & Restore data
-- **Data Privacy**: All data is stored locally on the device.
-
-## Technology Stack
-- **Language**: Kotlin
-- **UI Framework**: Jetpack Compose
-- **Architecture**: MVVM (Model-View-ViewModel)
-- **Database**: Room Database (SQLite)
-- **Data Storage**: DataStore (Preferences)
-- **Navigation**: Jetpack Navigation Compose
-
-## Setup
-1. Clone the repository.
-2. Open the project in Android Studio.
-3. Sync Gradle files.
-4. Run the application on an emulator or physical device (Minimum SDK: 24).
+- **Data Privacy**: All data is stored locally on your device.
 
 ## Usage
 1. **Profile Setup**: Enter your name, school, course, company, and required hours on the Profile screen.
