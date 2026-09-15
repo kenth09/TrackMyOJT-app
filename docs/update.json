@@ -1,0 +1,9 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://kenth09.github.io/TrackMyOJT-app/TrackMyOJT-1.1.1.apk",
+  "releaseNotes": "Connect in-app updates to the official TrackMyOJT GitHub Pages host.",
+  "apkSha256": "0efb9a89080f6632dcd6935b206fb714bc507cedb0cb443be2cfe671fcc5679b",
+  "apkSizeBytes": 21461775,
+  "minSdk": 24
+}
