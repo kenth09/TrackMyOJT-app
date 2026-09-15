@@ -63,11 +63,11 @@ GitHub publishing instructions: https://docs.github.com/en/pages/getting-started
 
 1. Increase `trackmyojt.versionCode` in `gradle.properties` (next: 4), and set the new version name (for example, `1.1.2`).
 2. Build an APK with the same application ID and signing key as the installed app. Use a signed APK, not an Android App Bundle (`.aab`).
-3. Place the APK in `docs` with a new filename, such as `TrackMyOJT-1.1.1.apk`.
+3. Place the APK in `docs` with a new filename, such as `TrackMyOJT-1.1.2.apk`.
 4. Calculate its checksum in PowerShell:
 
    ```powershell
-   (Get-FileHash -LiteralPath .\docs\TrackMyOJT-1.1.1.apk -Algorithm SHA256).Hash.ToLowerInvariant()
+   (Get-FileHash -LiteralPath .\docs\TrackMyOJT-1.1.2.apk -Algorithm SHA256).Hash.ToLowerInvariant()
    ```
 
 5. Update `docs/update.json` with the APK's actual version code, version name, download URL, checksum, and release notes. Keep `ota/update.json` synchronized if retaining that example. Update the download link in `docs/index.html` too.
